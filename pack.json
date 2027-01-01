@@ -1,7 +1,7 @@
 {
     "format":  1,
     "minecraft":  "1.20.1",
-    "updated":  "2027-01-01T14:34:24Z",
+    "updated":  "2027-01-01T14:37:27Z",
     "mods":  [
                  {
                      "file":  "alexsmobs-1.22.9.jar",
@@ -347,15 +347,6 @@
                      "url":  "https://cdn.modrinth.com/data/xSPwKFIW/versions/tA6o2Ciq/ironspawners-1.0.0.jar"
                  },
                  {
-                     "file":  "jacks-backpacks-forge-1.20.1-1.0.0.jar",
-                     "ids":  [
-                                 "jacksbackpacks"
-                             ],
-                     "size":  38145,
-                     "sha256":  "5fa11ab9d0c58bbf254eaab188bf7b4bac203a41e141cc980fc18cebd0d1cb1c",
-                     "url":  "https://mediafilez.forgecdn.net/files/8555/81/jacks-backpacks-forge-1.20.1-1.0.0.jar"
-                 },
-                 {
                      "file":  "Jade-1.20.1-Forge-11.13.3.jar",
                      "ids":  [
                                  "jade"
@@ -489,6 +480,24 @@
                      "size":  511601,
                      "sha256":  "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
                      "url":  "https://cdn.modrinth.com/data/PxQSWIcD/versions/I156ee3A/sodiumdynamiclights-forge-1.0.10-1.20.1.jar"
+                 },
+                 {
+                     "file":  "sophisticatedbackpacks-1.20.1-3.26.30.2331.jar",
+                     "ids":  [
+                                 "sophisticatedbackpacks"
+                             ],
+                     "size":  1349799,
+                     "sha256":  "9d8fd4d183ee9a859399a7c6d17425a214c913b9afb3adb8b901e6c945edaea6",
+                     "url":  "https://cdn.modrinth.com/data/TyCTlI4b/versions/g9UGuRPy/sophisticatedbackpacks-1.20.1-3.26.30.2331.jar"
+                 },
+                 {
+                     "file":  "sophisticatedcore-1.20.1-1.5.54.2580.jar",
+                     "ids":  [
+                                 "sophisticatedcore"
+                             ],
+                     "size":  1819586,
+                     "sha256":  "4d070039975f7034abd51474ec2d6d9c4e1b45922ebdf5826ea391fca4b1610f",
+                     "url":  "https://cdn.modrinth.com/data/nmoqTijg/versions/eno2iPv3/sophisticatedcore-1.20.1-1.5.54.2580.jar"
                  },
                  {
                      "file":  "sound-physics-remastered-forge-1.20.1-1.5.1.jar",
