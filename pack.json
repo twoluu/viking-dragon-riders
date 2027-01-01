@@ -1,7 +1,7 @@
 {
     "format":  1,
     "minecraft":  "1.20.1",
-    "updated":  "2026-12-30T09:24:34Z",
+    "updated":  "2027-01-01T12:49:39Z",
     "mods":  [
                  {
                      "file":  "alexsmobs-1.22.9.jar",
@@ -220,13 +220,13 @@
                      "url":  "https://mediafilez.forgecdn.net/files/10643/216/dragon-cinematic-audio-1.7.1-forge-1.20.1.jar"
                  },
                  {
-                     "file":  "dragonup-1.7.1.jar",
+                     "file":  "dragonup-1.7.2.jar",
                      "ids":  [
                                  "dragonflightsuit"
                              ],
-                     "size":  1091940,
-                     "sha256":  "acac09622199c31a355e89ad921f7c18bb35884fd5ae7c0cdc778d178abacecd",
-                     "url":  "https://raw.githubusercontent.com/twoluu/viking-dragon-riders/main/files/acac09622199c31a355e89ad921f7c18bb35884fd5ae7c0cdc778d178abacecd.jar"
+                     "size":  1094377,
+                     "sha256":  "40c523bce0510cadbdc2fb29bb191bfe295b72c3ffc1b788a13682c2ac303869",
+                     "url":  "https://raw.githubusercontent.com/twoluu/viking-dragon-riders/main/files/40c523bce0510cadbdc2fb29bb191bfe295b72c3ffc1b788a13682c2ac303869.jar"
                  },
                  {
                      "file":  "dragonup-bridge-1.0.0.jar",
